@@ -48,7 +48,7 @@
     "@types/node": "^26.6.11",
     "eslint": "^10.16.0",
     "eslint-plugin-format": "^2.0.1",
-    "tsdown": "^0.23.8",
+    "tsdown": "^0.23.9",
     "tsx": "^4.23.15",
     "typescript": "^6.0.3"
   }
