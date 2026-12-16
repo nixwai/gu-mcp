@@ -209,10 +209,10 @@ importers:
         version: 2.0.1(eslint@10.17.0)
       tsdown:
         specifier: ^0.23.10
-        version: 0.23.10(tsx@4.23.15)(typescript@6.0.3)
+        version: 0.23.10(tsx@4.23.16)(typescript@6.0.3)
       tsx:
-        specifier: ^4.23.15
-        version: 4.23.15
+        specifier: ^4.23.16
+        version: 4.23.16
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -2385,8 +2385,8 @@ packages:
       unrun:
         optional: true
 
-  tsx@4.23.15:
-    resolution: {integrity: sha512-Yiex1Ovn8z2xPpOWckIiysV1SSyRMY9BkLF++q0yKiDxCqRhosKfMg3janKkiLBwZ5c/YryloKwGZcrEmtwxKw==}
+  tsx@4.23.16:
+    resolution: {integrity: sha512-AdAQF29QXfohymtFo7DAJVTfkiWrfPNVxlfs0vrS9Sly/FZfPBJRG308k51LNHY6lxPCdjIlxKwCGVY2kyqmKA==}
     engines: {node: '>=18.0.0'}
     hasBin: true
 
@@ -4746,7 +4746,7 @@ snapshots:
     dependencies:
       typescript: 6.0.3
 
-  tsdown@0.23.10(tsx@4.23.15)(typescript@6.0.3):
+  tsdown@0.23.10(tsx@4.23.16)(typescript@6.0.3):
     dependencies:
       cac: 7.1.1
       defu: 6.1.7
@@ -4763,7 +4763,7 @@ snapshots:
       unconfig-core: 7.5.0
       verkit: 0.5.0
     optionalDependencies:
-      tsx: 4.23.15
+      tsx: 4.23.16
       typescript: 6.0.3
     transitivePeerDependencies:
       - '@volar/typescript'
@@ -4772,7 +4772,7 @@ snapshots:
       - tsrs
       - vue-tsc
 
-  tsx@4.23.15:
+  tsx@4.23.16:
     dependencies:
       esbuild: 0.28.2
     optionalDependencies:
